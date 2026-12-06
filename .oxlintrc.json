@@ -1,0 +1,8 @@
+{
+  "plugins": ["react"],
+  "env": {
+    "browser": true,
+    "jest": true,
+    "vitest": true
+  }
+}

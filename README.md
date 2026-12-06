@@ -4,17 +4,16 @@ Check out the project [here](https://swkeever.github.io/beautimage).
 
 ## Introduction
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app). Visit [their documentation](https://create-react-app.dev/docs/available-scripts) for more information on the scripts made available by Create React App.
+Use Node.js 22.22.2+ (22.x), 24.15+ (24.x), or 26+, then run `npm ci` and `npm start`. Run `npm test` for the Vitest suite and `npm run build` for the GitHub Pages bundle in `build/`.
 
 ## Setup
 
 ### API
 
-You will need to visit [Unsplash Developers](https://unsplash.com/developers) and create a free app in order to get an API access key and secret. Once you have the API keys, put them in a file named `.env` in the project root directory as shown below. This needs to be done since `.env` is ignored by git.
+You will need to visit [Unsplash Developers](https://unsplash.com/developers) and create a free app in order to get an API access key. Put it in a file named `.env` in the project root directory as shown below. Do not put the Unsplash secret in this client app. Only the public access key is bundled into the browser code.
 
 ```
 REACT_APP_ACCESS_KEY=<access_key>
-REACT_APP_SECRET_KEY=<secret_key>
 ```
 
 ## Important

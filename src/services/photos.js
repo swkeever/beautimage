@@ -4,7 +4,7 @@ const baseUrl = 'https://api.unsplash.com';
 export const PER_PAGE = 12;
 
 const getAuthHeader = () => ({
-  Authorization: `Client-ID ${process.env.REACT_APP_ACCESS_KEY}`,
+  Authorization: `Client-ID ${import.meta.env.REACT_APP_ACCESS_KEY}`,
 });
 
 const getPhotos = async (page) => {

@@ -8,7 +8,6 @@ import { animateScroll } from 'react-scroll';
 import { withRouter } from 'react-router-dom';
 import ReactRouterPropTypes from 'react-router-prop-types';
 import photoService from '../services/photos';
-// eslint-disable-next-line import/no-cycle
 import { MessageContext } from '../App';
 import Masonry from './Masonry';
 import scrollOptionsType from '../types/scrollOptions';
